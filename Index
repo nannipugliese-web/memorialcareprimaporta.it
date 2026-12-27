@@ -1,111 +1,148 @@
-<!DOCTYPE html>
-<html lang="it">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Memorial Care Prima Porta | Cura Tombe e Luce Votiva Cimitero Flaminio</title>
-<meta name="description" content="Pulizia, manutenzione tombe, posa fiori e pagamento luce votiva esclusivamente al Cimitero Flaminio (Prima Porta, Roma). Report fotografico su WhatsApp.">
-<link rel="preconnect" href="https://googleapis.com">
-<link rel="preconnect" href="https://gstatic.com" crossorigin>
-<link href="https://googleapis.com" rel="stylesheet">
-<style>
-:root{--bg-cream:#FAF9F6;--bg-white:#FFF;--primary:#1F3A33;--primary-light:#2D5248;--accent:#B89758;--whatsapp:#25D366;--whatsapp-dark:#1EBE5D;--text-dark:#1E2422;--text-muted:#5A6561;--border:#E6E4DD}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg-cream);color:var(--text-dark);line-height:1.6}
-h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.2}
-.container{max-width:1100px;margin:0 auto;padding:0 20px}
-header{background:var(--bg-white);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
-.nav-inner{display:flex;justify-content:space-between;align-items:center;height:74px}
-.logo{display:flex;flex-direction:column;text-decoration:none}
-.logo-main{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--primary)}
-.logo-sub{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);font-weight:600}
-.nav-links{display:flex;gap:22px;align-items:center}
-.nav-links a{text-decoration:none;color:var(--text-dark);font-size:.9rem;font-weight:500}
-.btn-nav{background:var(--primary);color:#fff!important;padding:9px 16px;border-radius:6px;font-weight:600!important}
-.hero{padding:95px 0 85px;background:linear-gradient(rgba(18,34,29,.60),rgba(18,34,29,.76)),url('sfondo.jpg') center/cover no-repeat;background-color:var(--primary);text-align:center;color:#fff}
-.badge{display:inline-block;background:rgba(255,255,255,.15);backdrop-filter:blur(4px);color:#F4E8CE;border:1px solid rgba(255,255,255,.28);padding:6px 15px;border-radius:50px;font-size:.8rem;font-weight:600;margin-bottom:20px}
-.hero h1{font-size:clamp(2.3rem,5vw,3.7rem);color:#fff;max-width:820px;margin:0 auto 18px;text-shadow:0 2px 14px rgba(0,0,0,.4)}
-.hero p{font-size:1.1rem;color:rgba(255,255,255,.94);max-width:650px;margin:0 auto 32px;text-shadow:0 1px 8px rgba(0,0,0,.35)}
-.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.btn-wa{display:inline-flex;align-items:center;gap:10px;background:var(--whatsapp);color:#fff;text-decoration:none;padding:15px 26px;border-radius:8px;font-weight:700;font-size:1rem;box-shadow:0 8px 24px rgba(0,0,0,.28);transition:.2s}
-.btn-wa:hover{background:var(--whatsapp-dark);transform:translateY(-2px)}
-.btn-sec{display:inline-flex;align-items:center;background:rgba(255,255,255,.15);backdrop-filter:blur(4px);color:#fff;border:1px solid rgba(255,255,255,.5);text-decoration:none;padding:15px 24px;border-radius:8px;font-weight:600}
-.hero-trust{margin-top:36px;display:flex;justify-content:center;gap:22px;flex-wrap:wrap;font-size:.88rem;color:rgba(255,255,255,.92)}
-section{padding:70px 0}
-.sec-head{text-align:center;max-width:640px;margin:0 auto 46px}
-.sec-head h2{font-size:clamp(2rem,4vw,2.6rem);color:var(--primary);margin-bottom:10px}
-.sec-head p{color:var(--text-muted)}
-.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
-.card{background:var(--bg-white);padding:32px 26px;border-radius:12px;border:1px solid var(--border)}
-.step-num{width:36px;height:36px;background:var(--primary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:16px}
-.card h3{font-size:1.45rem;color:var(--primary);margin-bottom:8px}
-.card p{color:var(--text-muted);font-size:.94rem}
-.ba-sec{background:var(--bg-white);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-.ba-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px;max-width:860px;margin:0 auto}
-.ba-card{border-radius:12px;overflow:hidden;border:1px solid var(--border);background:var(--bg-cream)}
-.ba-img{position:relative;height:300px;background:#E8E5DC;display:flex;align-items:center;justify-content:center}
-.ba-img img{width:100%;height:100%;object-fit:cover}
-.ba-tag{position:absolute;top:12px;left:12px;padding:4px 12px;border-radius:4px;font-size:.75rem;font-weight:700;text-transform:uppercase;color:#fff}
-.tag-b{background:rgba(30,36,34,.82)}.tag-a{background:var(--primary)}
-.ba-cap{padding:15px 18px;font-size:.9rem;color:var(--text-muted)}
-.p-card{background:var(--bg-white);border:1px solid var(--border);border-radius:14px;padding:34px 26px;display:flex;flex-direction:column;justify-content:space-between;position:relative}
-.p-card.feat{border:2px solid var(--primary);box-shadow:0 12px 30px rgba(31,58,51,.08)}
-.pop-tag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-size:.74rem;font-weight:700;text-transform:uppercase;padding:4px 14px;border-radius:50px}
-.price{font-size:2.4rem;font-weight:700;margin:18px 0;display:flex;align-items:baseline;gap:6px}
-.price span{font-size:.92rem;font-weight:400;color:var(--text-muted)}
-.feats{list-style:none;margin-bottom:26px}
-.feats li{padding:7px 0;border-bottom:1px solid #F2F0EA;font-size:.92rem;display:flex;gap:8px}
-.feats li::before{content:"✓";color:var(--primary);font-weight:700}
-.btn-c{display:block;text-align:center;padding:13px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.94rem}
-.btn-out{border:1px solid var(--primary);color:var(--primary)}
-.btn-sol{background:var(--primary);color:#fff}
-.luce-box{margin-top:40px;background:linear-gradient(135deg,#1F3A33,#284940);color:#fff;border-radius:16px;padding:36px 32px;display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:center}
-.luce-tag{display:inline-block;background:rgba(184,151,88,.22);color:#E8C987;border:1px solid rgba(184,151,88,.4);padding:4px 12px;border-radius:50px;font-size:.76rem;font-weight:700;text-transform:uppercase;margin-bottom:12px}
-.luce-box h3{font-size:1.9rem;color:#fff;margin-bottom:10px}
-.luce-box p{color:rgba(255,255,255,.86);font-size:.95rem;margin-bottom:14px}
-.luce-list{list-style:none;display:flex;flex-direction:column;gap:7px;font-size:.9rem}
-.luce-list li::before{content:"🕯️ "}
-.luce-act{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:24px;border-radius:12px;text-align:center}
-.luce-pr{font-size:1.9rem;font-weight:700;color:#E8C987}
-.luce-sub{font-size:.82rem;color:rgba(255,255,255,.75);margin-bottom:16px}
-.btn-luce{display:block;background:var(--accent);color:#fff;text-decoration:none;padding:13px;border-radius:8px;font-weight:700}
-.faq-list{max-width:740px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
-details{background:var(--bg-white);border:1px solid var(--border);border-radius:10px;padding:18px 22px}
-summary{font-weight:600;color:var(--primary);cursor:pointer;list-style:none;display:flex;justify-content:space-between}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--accent);font-size:1.3rem}
-details[open] summary::after{content:"−"}
-details p{margin-top:10px;color:var(--text-muted);font-size:.94rem}
-footer{background:var(--primary);color:rgba(255,255,255,.85);padding:45px 0 28px;text-align:center}
-footer .logo-main{color:#fff}
-footer p{max-width:540px;margin:12px auto 20px;font-size:.88rem;color:rgba(255,255,255,.72)}
-.f-bot{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:.8rem;color:rgba(255,255,255,.6)}
-.wa-float{position:fixed;bottom:22px;right:22px;background:var(--whatsapp);color:#fff;border-radius:50px;padding:13px 20px;display:flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.22);z-index:999}
-.wa-icon{width:23px;height:23px;fill:currentColor}
-@media(max-width:820px){.luce-box{grid-template-columns:1fr;padding:28px 22px}}
-@media(max-width:768px){.nav-links{display:none}.hero{padding:70px 0 60px}.wa-float span{display:none}.wa-float{padding:14px;border-radius:50%}}
-</style>
-</head>
-<body>
-<header>
-  <div class="container nav-inner">
-    <a href="#" class="logo"><span class="logo-main">Memorial Care Prima Porta</span><span class="logo-sub">Cimitero Flaminio • Roma</span></a>
-    <nav class="nav-links">
-      <a href="#come-funziona">Come funziona</a>
-      <a href="#risultati">Prima e Dopo</a>
-      <a href="#pacchetti">Pacchetti</a>
-      <a href="#luce-votiva">Luce Votiva</a>
-      <a href="#faq">Domande</a>
-      <a href="https://wa.me." target="_blank" rel="noopener" class="btn-nav">Contattaci</a>
-    </nav>
+      <a href="https://wa.me." target="_blank" rel="noopener" class="btn-wa">Scrivici su WhatsApp</a>
+      <a href="#pacchetti" class="btn-sec">Vedi i pacchetti</a>
+    </div>
+    <div class="hero-trust">
+      <span>✓ Interventi entro 48/72 ore</span>
+      <span>✓ Prodotti neutri per marmo e travertino</span>
+      <span>✓ Gestione bollettini luce votiva</span>
+    </div>
   </div>
-</header>
+</section>
 
-<section class="hero">
+<section id="come-funziona">
   <div class="container">
-    <div class="badge">Servizio dedicato esclusivamente al Cimitero Flaminio (Prima Porta)</div>
-    <h1>Ci prendiamo cura della tomba dei tuoi cari, come faresti tu.</h1>
-    <p>Pulizia delicata di lapidi, loculi e tombe a terra, posa fiori freschi e gestione pagamento luce votiva a Prima Porta. Con report fotografico <strong>Prima e Dopo</strong> inviato subito su WhatsApp.</p>
-    <div class="hero-cta">
-      <a href="https://wa.me." target="_blank" rel="noopener" class="btn-wa">
+    <div class="sec-head">
+      <h2>Un gesto d'affetto, semplice e trasparente</h2>
+      <p>Sappiamo quanto sia difficile raggiungere il Cimitero Flaminio se vivi lontano, hai poco tempo o difficoltà negli spostamenti.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card"><div class="step-num">1</div><h3>Indicaci la sepoltura</h3><p>Scrivici su WhatsApp il nome del defunto e, se lo ricordi, il reparto o il riquadro al Cimitero Flaminio. Se non lo sai, lo cerchiamo noi presso gli uffici.</p></div>
+      <div class="card"><div class="step-num">2</div><h3>Pulizia, fiori e controllo luce</h3><p>Raggiungiamo la lapide ed eseguiamo una pulizia accurata con detergenti neutri, lucidiamo i bronzi, sistemiamo i fiori e verifichiamo che la luce votiva sia accesa.</p></div>
+      <div class="card"><div class="step-num">3</div><h3>Foto Prima e Dopo</h3><p>Appena terminato l'intervento, ricevi direttamente su WhatsApp le foto dettagliate prima e dopo la pulizia per verificare subito il risultato.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="risultati" class="ba-sec">
+  <div class="container">
+    <div class="sec-head">
+      <h2>La cura dei dettagli si vede</h2>
+      <p>Esempio di intervento di pulizia ordinaria su marmo e travertino al Cimitero Flaminio.</p>
+    </div>
+    <div class="ba-grid">
+      <div class="ba-card">
+        <div class="ba-img"><img src="prima.jpg" alt="Prima della pulizia" onerror="this.style.display='none'"><span class="ba-tag tag-b">Prima</span></div>
+        <div class="ba-cap">Accumulo di polvere, smog, foglie secche e residui calcarei dovuti agli agenti atmosferici.</div>
+      </div>
+      <div class="ba-card">
+        <div class="ba-img"><img src="dopo.jpg" alt="Dopo la pulizia" onerror="this.style.display='none'"><span class="ba-tag tag-a">Dopo</span></div>
+        <div class="ba-cap">Marmo deterso con prodotti non aggressivi, portafiori pulito e fiori freschi sistemati.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pacchetti">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Tariffe chiare, senza sorprese</h2>
+      <p>Nessun costo di trasferta: operiamo esclusivamente all'interno del Cimitero Flaminio di Prima Porta.</p>
+    </div>
+    <div class="grid-3">
+      <div class="p-card">
+        <div>
+          <h3>Intervento Singolo</h3>
+          <p style="font-size:.9rem;color:var(--text-muted)">Ideale per una ricorrenza o una prima prova del servizio.</p>
+          <div class="price">39 € <span>/ intervento</span></div>
+          <ul class="feats">
+            <li>Lavaggio delicato lapide / marmo</li>
+            <li>Pulizia portafiori e lucidatura bronzi</li>
+            <li>Rimozione foglie secche ed erbacce</li>
+            <li>Controllo accensione luce votiva</li>
+            <li>Report fotografico Prima &amp; Dopo su WhatsApp</li>
+          </ul>
+        </div>
+        <a href="https://wa.me€%20al%20Cimitero%20Flaminio." target="_blank" rel="noopener" class="btn-c btn-out">Prenota Intervento Singolo</a>
+      </div>
+
+      <div class="p-card feat">
+        <span class="pop-tag">Più richiesto</span>
+        <div>
+          <h3>Sempre Curata</h3>
+          <p style="font-size:.9rem;color:var(--text-muted)">Presenza costante ogni mese, senza vincoli annuali.</p>
+          <div class="price">29 € <span>/ mese</span></div>
+          <ul class="feats">
+            <li>1 pulizia completa ogni mese</li>
+            <li>1 mazzo di fiori freschi di stagione incluso</li>
+            <li>Pulizia portafiori e controllo lumino</li>
+            <li>Avviso scadenza/stato luce votiva</li>
+            <li>Report fotografico mensile su WhatsApp</li>
+            <li>Disdici quando vuoi con un messaggio</li>
+          </ul>
+        </div>
+        <a href="https://wa.me€%20al%20Cimitero%20Flaminio." target="_blank" rel="noopener" class="btn-c btn-sol">Attiva Piano Mensile</a>
+      </div>
+
+      <div class="p-card">
+        <div>
+          <h3>Pacchetto Ricorrenze</h3>
+          <p style="font-size:.9rem;color:var(--text-muted)">3 interventi mirati nelle date più importanti dell'anno.</p>
+          <div class="price">99 € <span>/ 3 interventi</span></div>
+          <ul class="feats">
+            <li>3 pulizie complete nelle date scelte da te</li>
+            <li>Fiori freschi inclusi in ogni visita</li>
+            <li>Lucidatura bronzi e pulizia vasi</li>
+            <li>Report fotografico per ogni data</li>
+          </ul>
+        </div>
+        <a href="https://wa.me€%20al%20Cimitero%20Flaminio." target="_blank" rel="noopener" class="btn-c btn-out">Scegli Pacchetto Ricorrenze</a>
+      </div>
+    </div>
+
+    <div id="luce-votiva" class="luce-box">
+      <div>
+        <span class="luce-tag">Servizio Extra Molto Richiesto</span>
+        <h3>Gestione e Pagamento Luce Votiva</h3>
+        <p>Molti familiari dimenticano la scadenza annuale della lampada votiva o non ricevono il bollettino a casa, rischiando il distacco e costi di riallaccio. Pensiamo a tutto noi per te.</p>
+        <ul class="luce-list">
+          <li>Verifica sul posto se la lampada votiva è accesa o fulminata</li>
+          <li>Recupero codice utenza e pagamento bollettino per tuo conto</li>
+          <li>Invio immediato della ricevuta e foto del lumino acceso su WhatsApp</li>
+        </ul>
+      </div>
+      <div class="luce-act">
+        <div class="luce-pr">15 €</div>
+        <div class="luce-sub">commissione servizio + importo esatto del bollettino</div>
+        <a href="https://wa.me." target="_blank" rel="noopener" class="btn-luce">Incaricaci per la Luce Votiva</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--bg-white);border-top:1px solid var(--border)">
+  <div class="container">
+    <div class="sec-head">
+      <h2>Domande frequenti</h2>
+      <p>Tutto quello che c'è da sapere sul nostro servizio al Cimitero Flaminio.</p>
+    </div>
+    <div class="faq-list">
+      <details><summary>Come funziona l'incarico per il pagamento della luce votiva?</summary><p>Ti basta scriverci su WhatsApp i dati del defunto (e, se lo hai, il codice utenza o una vecchia ricevuta). Verifichiamo l'importo dovuto, effettuiamo il pagamento per tuo conto e ti inviamo subito la quietanza ufficiale insieme alla foto della lampada accesa sulla lapide. Paghi solo l'importo esatto del bollettino più 15 € di commissione.</p></details>
+      <details><summary>Non ricordo il reparto o il numero esatto del loculo, potete aiutarmi?</summary><p>Certamente. Ci bastano il nome, il cognome e la data approssimativa di nascita o decesso del tuo caro: effettuiamo noi la verifica presso gli uffici del Cimitero Flaminio prima dell'intervento.</p></details>
+      <details><summary>Che prodotti utilizzate per pulire il marmo e il travertino?</summary><p>Utilizziamo esclusivamente detergenti neutri specifici per pietre naturali e spugne non abrasive. Non usiamo mai candeggina, acidi o prodotti aggressivi che potrebbero opacizzare il marmo o rovinare le lettere in bronzo.</p></details>
+      <details><summary>Come avviene il pagamento?</summary><p>Puoi pagare comodamente a distanza tramite bonifico bancario, carta di credito/debito (link sicuro) o PayPal. Ti inviamo tutti i dettagli su WhatsApp una volta confermata la disponibilità.</p></details>
+      <details><summary>Lavorate anche su tombe a terra e cappelle di famiglia?</summary><p>Sì, operiamo su loculi, ossari, cinerari, tombe a terra (campi comuni e riquadri) e cappelle gentilizie in tutti i reparti del Cimitero Flaminio di Prima Porta.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <span class="logo-main">Memorial Care Prima Porta</span>
+    <p>Servizio indipendente di cura, pulizia ordinaria, posa fiori e gestione luce votiva dedicato alle famiglie con cari sepolti presso il Cimitero Flaminio (Prima Porta, Roma).</p>
+    <div class="f-bot">&copy; 2026 Memorial Care Prima Porta &bull; Roma (RM) &bull; Tutti i diritti riservati</div>
+  </div>
+</footer>
+
+<a href="https://wa.me." target="_blank" rel="noopener" class="wa-float" aria-label="Contattaci su WhatsApp">WhatsApp</a>
+</body>
+</html>
